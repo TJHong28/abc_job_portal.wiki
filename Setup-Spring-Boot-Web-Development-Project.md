@@ -97,4 +97,4 @@ Create a package for Controller and setup a controller.
 	</dependency>
 ```
 ### 10. Run Your Application
-Right-click on your main program, then `Run As` > **Java Application**.
+Right-click on your main program, then `Run As` > `Java Application`.
