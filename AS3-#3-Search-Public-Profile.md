@@ -51,3 +51,6 @@ In the code below, you can clearly see that, we try to re-use dashboard page (se
 				model.addAttribute("users", users);
 			}
 ```
+
+## Demo
+![Search Profile](https://user-images.githubusercontent.com/116070321/199247967-f9fe191a-6cf0-4c68-a2a2-2fe69eabf9f7.gif)
