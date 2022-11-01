@@ -47,4 +47,4 @@ Write a method to use `UserService` class function `retrieveAllUserProfile()` to
 ```
 
 ## Demo
-![image](https://user-images.githubusercontent.com/116070321/199244281-a12ddb56-17a9-46e6-aedb-85ff98d3b402.png)
+![image](https://user-images.githubusercontent.com/116070321/199244524-9c6bbd05-904c-4bc5-bf9d-7f5bad804114.png)
