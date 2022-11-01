@@ -179,3 +179,8 @@ public class CommonController {
 ```
 ## 7. Run your App
 Run your application. Try to perform signup (register) for a new user to create an account. If successful, you should be able to see new user created, and reflected on your database.
+
+## Demo
+![Registration](https://user-images.githubusercontent.com/116070321/199242666-5dfe8159-1dd0-4a38-a22b-7455874a0792.gif)
+
+![image](https://user-images.githubusercontent.com/116070321/199242078-afe96343-1068-462f-bbf9-e133632f9bcc.png)
